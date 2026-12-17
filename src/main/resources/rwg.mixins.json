@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.rwg.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RecruitPathEvaluatorMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
